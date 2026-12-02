@@ -1,63 +1,116 @@
 {
-  "sounds": [
-    {
-      "hits": [
-        {
-          "name": "aimbooster.wav",
-          "path": "kita\\sounds\\hits",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/aimbooster.wav"
-        },
-        {
-          "name": "mc XP gain.wav",
-          "path": "kita\\sounds\\hits",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/mc%20XP%20gain.wav"
-        },
-        {
-          "name": "mouthsound.wav",
-          "path": "kita\\sounds\\hits",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/mouthsound.wav"
-        },
-        {
-          "name": "rape.wav",
-          "path": "kita\\sounds\\hits",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/rape.wav"
-        },
-        {
-          "name": "satisfying click.wav",
-          "path": "kita\\sounds\\hits",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/satisfying%20click.wav"
-        }
-      ]
-    },
-    {
-      "kills": [
-        {
-          "name": "coin sound.wav",
-          "path": "kita\\sounds\\kills",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/coin%20sound.wav"
-        },
-        {
-          "name": "gay.wav",
-          "path": "kita\\sounds\\kills",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/gay.wav"
-        },
-        {
-          "name": "kabadabra.wav",
-          "path": "kita\\sounds\\kills",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/kabadabra.wav"
-        },
-        {
-          "name": "mambo.wav",
-          "path": "kita\\sounds\\kills",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/mambo.wav"
-        },
-        {
-          "name": "weiii.wav",
-          "path": "kita\\sounds\\kills",
-          "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/weiii.wav"
-        }
-      ]
-    }
+"sounds": [
+  {
+    "hits": [
+      {
+        "name": "aimbooster.wav",
+        "path": "kita\\sounds\\hits",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/aimbooster.wav"
+      },
+      {
+        "name": "mc XP gain.wav",
+        "path": "kita\\sounds\\hits",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/mc%20XP%20gain.wav"
+      },
+      {
+        "name": "mouthsound.wav",
+        "path": "kita\\sounds\\hits",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/mouthsound.wav"
+      },
+      {
+        "name": "rape.wav",
+        "path": "kita\\sounds\\hits",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/rape.wav"
+      },
+      {
+        "name": "satisfying click.wav",
+        "path": "kita\\sounds\\hits",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/hit/satisfying%20click.wav"
+      }
+    ]
+  },
+  {
+    "kills": [
+      {
+        "name": "coin sound.wav",
+        "path": "kita\\sounds\\kills",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/coin%20sound.wav"
+      },
+      {
+        "name": "gay.wav",
+        "path": "kita\\sounds\\kills",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/gay.wav"
+      },
+      {
+        "name": "kabadabra.wav",
+        "path": "kita\\sounds\\kills",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/kabadabra.wav"
+      },
+      {
+        "name": "mambo.wav",
+        "path": "kita\\sounds\\kills",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/mambo.wav"
+      },
+      {
+        "name": "weiii.wav",
+        "path": "kita\\sounds\\kills",
+        "source": "https://raw.githubusercontent.com/pvhak/storage/refs/heads/main/defaults/kill/weiii.wav"
+      }
+    ]
+  },
+  {
+    "weather": [
+      {
+        "thunder": [
+          {
+            "name": "cleanthunder.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/cleanthunder.wav"
+          },
+          {
+            "name": "drythunder.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/drythunder.wav"
+          },
+          {
+            "name": "loudthunder.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/loudthunder.wav"
+          },
+          {
+            "name": "loudthunder2.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/loudthunder2.wav"
+          },
+          {
+            "name": "one.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/one.wav"
+          },
+          {
+            "name": "thunder.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/thunder.wav"
+          },
+          {
+            "name": "thunderclap.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/thunderclap.wav"
+          },
+          {
+            "name": "two.wav",
+            "path": "kita\\sounds\\weather\\thunder",
+            "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/thunder/two.wav"
+          }
+        ]
+      },
+      {
+        "name": "rain.wav",
+        "path": "kita\\sounds\\weather",
+        "source": "https://github.com/pvhak/storage/raw/refs/heads/main/defaults/weather/rain.wav"
+      }
+    ]
+  }
   ],
   "imgs": [
     {
